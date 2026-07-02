@@ -1,0 +1,14 @@
+# Data (regenerate: download MNIST from Kaggle, then run create_csv.ipynb)
+datasets/
+datasets_final/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
